@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cpp3ft3etq87y"
+path="res://.godot/imported/Start music.mp3-2171b259a4442aa78af7ffc7533f1246.mp3str"
+
+[deps]
+
+source_file="res://title_scene/audio/Start music.mp3"
+dest_files=["res://.godot/imported/Start music.mp3-2171b259a4442aa78af7ffc7533f1246.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
